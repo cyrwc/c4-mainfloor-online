@@ -1,14 +1,108 @@
 <!DOCTYPE html>
 <head><title></title>
 <link rel="stylesheet" href="style.css"></head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+* {box-sizing: border-box;}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.topnav {
+  overflow: hidden;
+  background-color: #e9e9e9;
+}
+
+.topnav a {
+  float: left;
+  display: block;
+  color: black;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+.topnav a:hover {
+  background-color: #ddd;
+  color: black;
+}
+
+.topnav a.active {
+  background-color: #2196F3;
+  color: white;
+}
+
+.topnav .search-container {
+  float: right;
+}
+
+.topnav input[type=text] {
+  padding: 6px;
+  margin-top: 8px;
+  font-size: 17px;
+  border: none;
+}
+
+.topnav .search-container button {
+  float: right;
+  padding: 6px;
+  margin-top: 8px;
+  margin-right: 16px;
+  background: #ddd;
+  font-size: 17px;
+  border: none;
+  cursor: pointer;
+}
+
+.topnav .search-container button:hover {
+  background: #ccc;
+}
+
+@media screen and (max-width: 600px) {
+  .topnav .search-container {
+    float: none;
+  }
+  .topnav a, .topnav input[type=text], .topnav .search-container button {
+    float: none;
+    display: block;
+    text-align: left;
+    width: 100%;
+    margin: 0;
+    padding: 14px;
+  }
+  .topnav input[type=text] {
+    border: 1px solid #ccc;  
+  }
+}
+</style>
+</head>
+<body>
+
+<div class="topnav">
+  <a class="active" href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+  <div class="search-container">
+    <form action="/action_page.php">
+      <input type="text" placeholder="Search.." name="search">
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+</div>
+
+<div style="padding-left:16px">
 <body>
     <h1>Centre[4] Traditional Studio Map</h1>
     <h4><a href="https://cyrwc.github.io/CChen-artsite/">Cyril Gaaman Chen</a></h4>
-    <p>The traditional studio walk-through is a collaborative accessibility feature developed with Centre[4] Arts as part of the Beacon Project. </p>
+    <p>The traditional studio walk-through is a collaborative accessibility feature currently in development with Centre[4] Arts as part of the Beacon Project. </p>
 
 <ol>
     <h3>Front Area</h3>
     <li>Work Tables</li>
+    <img src="Photos/01-Work_Tables.png" alt="Work Tables photograph by Cyril Gaaman Chen"style="width:696px;height:464px;">
     <p>There are a number of mobile and fixed worktables in the studio. The tables found in the designated clean
 corner near the flat files may be used as work tables for drawing, tearing paper, and cleaning prints. There is
 a stainless steel top table that may be used for things like preparing etching plates, operating heat guns,
@@ -17,6 +111,7 @@ edges of the tables. If a table is moved for the convenience of printing, please
 access to any fire exits, eyewash stations, or sinks. When finished working, please return the tables to their
 place of origin and ensure they are tucked out of the way.</p>
     <li>Glass-top Intaglio Inking Tables</li>
+    <img src="Photos/02-Glass_Top_Intaglio.png" alt="Glass-top Intaglio Inking Tables photograph by Cyril Gaaman Chen" style="width:696px;height:464px;">
     <p>The glass-top tables are for inking and other dirty work. Clean them after each use. First scrape away any
 excess ink onto scrap newsprint which is thrown into the trash bin, followed by cleaning with vegetable or
 light mineral oil to break down the ink. Once softened the ink can be wiped away with a heavy paper towel
@@ -27,10 +122,12 @@ On the glass tables, you will find old phone books or catalogues for wiping plat
     <p>It should be noted that the glass-top in the lithography area should only be cleaned with mineral spirits as
 any reduced toxicity cleanup process can leave a residue that will disrupt the traditional litho process.</p>
     <li>Cleanup Sinks</li>
+    <img src="Photos/04-Cleanup_sink.png" alt="Cleanup Sink photograph by Cyril Gaaman Chen" style="width:696px;height:464px;">
     <p>There is a cleanup sink located in the Traditional Studio. This is for washing your hands and for cleaning up
 water-based materials only.<b> Do not use this sink for inks, plate polishing, and other printmaking
 applications; there is another sink in the solvent/etching room for these uses.</b></p>    
     <li>Drying Racks</li>
+    <img src="Photos/05-Drying_Racks.png" alt="Drying Racks photograph by Cyril Gaaman Chen" style="width:696px;height:464px;">
     <p>Feel free to move a rack to a location convenient for you. <b>Do not leave your prints there for longer than
 necessary; this is not long-term storage.</b> Any prints left on the drying racks for an extended period will be
 moved to the “Dry Prints” flat file in the main floor studio. If there is a lot of material above the rack
@@ -66,6 +163,7 @@ for the next person to print. There is an inking station set up directly beside 
 to operate this press, please ask for assistance from the Studio Technician. Make sure the press bed is clean
 when you are done printing. Gum or residue from an etch can be cleaned with water; ink should be cleaned with solvent.</p>
         <li>Litho Stones</li>
+    <img src="Photos/08-litho_stones.png" alt="Litho Stones photograph by Cyril Gaaman Chen" style="width:696px;height:464px;">
         <p>Centre3 has a range of lithographic stones that vary in size and colour. These are available for members to
 use, as long as it is not currently in use by another member. Stones are stored under the counters that run
 along the North wall of the main studio and under the second inking station. There is an inventory/sign-out
