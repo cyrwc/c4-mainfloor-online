@@ -5,3 +5,4 @@ Main gallery traditional studio
 - text to speech
 - video integration
 - photos
+- interactive map
