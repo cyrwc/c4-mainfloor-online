@@ -1,6 +1,56 @@
+.search-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: .25rem;
+  color: rgb(31, 16, 45);
+}
 
+input {
+  font-size: 1rem;
+  color:rgb(50, 34, 66);
+}
+
+
+input .search-wrapper {
+    background-color:#f47443;
+    color:rgb(0, 0, 0);
+}
+
+.user-cards {
+  display: grid;
+  grid-template-columns: repeat (auto-fill, minmax(150px, 1fr));
+  gap: .25rem;
+  margin-top: 1rem;
+}
+
+.card{
+  border: 7 px sold rgb(0, 0, 0);
+  background-color: rgb(255, 255, 255);
+  padding: .5rem;
+}
+
+.card > .header {
+  margin-bottom: .25rem;
+  color:rgb(0, 0, 0);
+}
+
+.card > .body {
+  font-size: .8rem;
+  color:rgb(0, 0, 0);
+}
 body{
   width: 800px;
   padding: 50px;
   margin: 60px;
+  font-family: Arial, sans-serif;
+  color: rgb(16, 8, 20);
+      background-color: rgb(255, 255, 255);
+}
+
+h1 {
+  color:rgb(0, 0, 0);
+}
+
+h4 {
+  color:#f47443;
 }
