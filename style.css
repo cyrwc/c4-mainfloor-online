@@ -14,6 +14,8 @@ input {
 input .search-wrapper {
     background-color:#f47443;
     color:rgb(0, 0, 0);
+    height: 20px;
+    width: 150px;
 }
 
 .user-cards {
